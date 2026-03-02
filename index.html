@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio Web Developer Giovani Harmawansyah" />
+    <title>DevStudio Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Navigasi utama">
+      <div class="navbar__logo">
+        <a href="#home" class="logo-link">
+          <span class="logo-icon">&#9670;</span>
+          <span class="logo-text">DevStudio</span>
+        </a>
+      </div>
+
+      <ul class="navbar__links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="navbar__cta">
+        <a href="#contact" class="btn-primary">Hire Me</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero__content">
+          <span class="hero__badge">Available for Work</span>
+
+          <h1 class="hero__title">
+            Hi, saya
+            <span class="highlight">Giovani Harmawansyah</span>
+            <br />
+            Web Developer
+          </h1>
+
+          <p class="hero__desc">
+            Saya membangun website yang cepat, responsif, dan tampak profesional. Mari buat sesuatu
+            yang luar biasa bersama.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#portfolio" class="btn-primary">Lihat Portfolio</a>
+            <a href="#contact" class="btn-outline">Hubungi Saya</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="skills" id="about">
+        <div class="container">
+          <header class="section-header">
+            <h2 class="section-title">Keahlian Saya</h2>
+            <p class="section-subtitle">Teknologi yang saya kuasai</p>
+          </header>
+
+          <div class="skills__grid">
+            <div class="skill-card">
+              <div class="skill-card__icon">&#128195;</div>
+              <h3>HTML & CSS</h3>
+              <p>
+                Semantic markup, aksesibilitas, Flexbox, Grid, animasi, dan responsive design untuk
+                semua layar.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card__icon">&#9889;</div>
+              <h3>JavaScript</h3>
+              <p>
+                DOM manipulation, Fetch API, dan logika interaktif untuk membangun antarmuka yang
+                dinamis.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card__icon">&#128013;</div>
+              <h3>Python</h3>
+              <p>
+                Scripting, logika backend, dan pembuatan aplikasi berbasis terminal maupun otomasi.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card__icon">&#128279;</div>
+              <h3>Git & GitHub</h3>
+              <p>
+                Version control, branching, kolaborasi tim, serta deploy project ke GitHub Pages.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card__icon">&#128451;</div>
+              <h3>SQLite</h3>
+              <p>
+                Perancangan database relasional, query SQL, dan integrasi database pada aplikasi
+                lokal.
+              </p>
+            </div>
+
+            <div class="skill-card">
+              <div class="skill-card__icon">&#128640;</div>
+              <h3>UI & Performance</h3>
+              <p>
+                Optimasi loading, image compression, Core Web Vitals, dan desain antarmuka yang
+                bersih.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="portfolio" id="portfolio">
+        <div class="container">
+          <h2 class="section-title">Portfolio</h2>
+          <p class="section-subtitle">Project yang pernah saya kerjakan</p>
+
+          <div class="portfolio__grid">
+            <div class="portfolio-card">
+              <div class="portfolio-card__image">
+                <img src="img/Antrian Perpus.png" alt="Sistem Antrian Perpustakaan" />
+                <span class="portfolio-card__zoom">&#128269; Perbesar</span>
+              </div>
+              <div class="portfolio-card__body">
+                <span class="portfolio-card__tag">Python · Terminal App</span>
+                <h3>Sistem Antrian Perpustakaan</h3>
+                <p>
+                  Aplikasi berbasis terminal menggunakan Python untuk mengelola antrian pengunjung
+                  perpustakaan secara efisien. Fitur mencakup pendaftaran antrian, pemanggilan
+                  pengunjung berikutnya, dan riwayat layanan.
+                </p>
+                <a href="#lightbox-antrian" class="btn-outline">Lihat Detail</a>
+              </div>
+            </div>
+
+            <div class="portfolio-card">
+              <div class="portfolio-card__image">
+                <img src="img/Dashboard Keuangan.png" alt="Dashboard Keuangan FinTrack" />
+                <span class="portfolio-card__zoom">&#128269; Perbesar</span>
+              </div>
+              <div class="portfolio-card__body">
+                <span class="portfolio-card__tag">HTML · CSS · JavaScript</span>
+                <h3>Dashboard Keuangan FinTrack</h3>
+                <p>
+                  Dashboard keuangan personal yang dibangun dengan HTML, CSS, dan JavaScript murni.
+                  Menampilkan saldo, riwayat transaksi, grafik pengeluaran, serta ringkasan keuangan
+                  bulanan secara real-time.
+                </p>
+                <a href="#lightbox-fintrack" class="btn-outline">Lihat Detail</a>
+              </div>
+            </div>
+
+            <div class="portfolio-card">
+              <div class="portfolio-card__image">
+                <img src="img/ERD Library.jpg" alt="ERD Library Management System" />
+                <span class="portfolio-card__zoom">&#128269; Perbesar</span>
+              </div>
+              <div class="portfolio-card__body">
+                <span class="portfolio-card__tag">Database · ERD · SQLite</span>
+                <h3>ERD Library Management System</h3>
+                <p>
+                  Perancangan Entity-Relationship Diagram untuk sistem manajemen perpustakaan.
+                  Mencakup entitas Books, Publisher, dan Member beserta relasi peminjaman buku yang
+                  terstruktur menggunakan SQLite.
+                </p>
+                <a href="#lightbox-erd" class="btn-outline">Lihat Detail</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container">
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-subtitle">Silakan hubungi saya melalui platform berikut</p>
+
+          <div class="contact-links">
+            <a href="mailto:emailkamu@email.com" class="btn-primary">Email</a>
+            <a href="https://wa.me/6285940604243" target="_blank" class="btn-outline">WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__inner">
+          <span class="footer__brand">&#9670; DevStudio</span>
+          <p class="footer__copy">
+            &copy; 2025 Giovani Harmawansyah. Dibuat dengan HTML & CSS murni.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- CSS-only Lightbox menggunakan :target -->
+    <div class="lightbox" id="lightbox-antrian">
+      <a href="#portfolio" class="lightbox__overlay"></a>
+      <div class="lightbox__content">
+        <a href="#portfolio" class="lightbox__close">&#10005;</a>
+        <img src="img/Antrian Perpus.png" alt="Sistem Antrian Perpustakaan" />
+        <p class="lightbox__caption">Sistem Antrian Perpustakaan</p>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-fintrack">
+      <a href="#portfolio" class="lightbox__overlay"></a>
+      <div class="lightbox__content">
+        <a href="#portfolio" class="lightbox__close">&#10005;</a>
+        <img src="img/Dashboard Keuangan.png" alt="Dashboard Keuangan FinTrack" />
+        <p class="lightbox__caption">Dashboard Keuangan FinTrack</p>
+      </div>
+    </div>
+
+    <div class="lightbox" id="lightbox-erd">
+      <a href="#portfolio" class="lightbox__overlay"></a>
+      <div class="lightbox__content">
+        <a href="#portfolio" class="lightbox__close">&#10005;</a>
+        <img src="img/ERD Library.jpg" alt="ERD Library Management System" />
+        <p class="lightbox__caption">ERD Library Management System</p>
+      </div>
+    </div>
+  </body>
+</html>
